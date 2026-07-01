@@ -1,0 +1,499 @@
+/*=====================================
+        1200px
+=====================================*/
+
+@media (max-width:1200px){
+
+.container{
+    max-width:95%;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.profile-wrapper{
+    width:370px;
+    height:370px;
+}
+
+.profile-wrapper img{
+    width:354px;
+    height:354px;
+}
+
+.about-title{
+    font-size:42px;
+}
+
+}
+
+/*=====================================
+        992px
+=====================================*/
+
+@media (max-width:992px){
+
+/* Navbar */
+
+.custom-navbar{
+    padding:15px 0;
+    background:rgba(10,15,35,.95);
+}
+
+.navbar-collapse{
+    margin-top:20px;
+    background:#111827;
+    border-radius:15px;
+    padding:20px;
+}
+
+.nav-item{
+    margin:12px 0;
+    text-align:center;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding-top:120px;
+}
+
+.hero .row{
+    flex-direction:column-reverse;
+}
+
+.hero h1{
+    font-size:52px;
+}
+
+.hero h3{
+    font-size:28px;
+}
+
+.hero-text{
+    margin:auto;
+}
+
+.hero-btns{
+    justify-content:center;
+}
+
+.profile-wrapper{
+    width:320px;
+    height:320px;
+    margin-bottom:50px;
+}
+
+.profile-wrapper img{
+    width:304px;
+    height:304px;
+}
+
+/* About */
+
+.about{
+    text-align:center;
+}
+
+.about .row{
+    flex-direction:column;
+}
+
+.about-image{
+    max-width:300px;
+    margin-bottom:40px;
+}
+
+.about-title::after{
+    margin:12px auto 0;
+}
+
+.about-description{
+    max-width:700px;
+    margin:25px auto;
+}
+
+.about-btns{
+    justify-content:center;
+}
+
+}
+/* /*=====================================
+        768px
+=====================================*/
+
+@media (max-width:768px){
+
+section{
+    padding:80px 0;
+}
+
+.section-heading h2,
+.heading h2{
+    font-size:34px;
+}
+
+.section-heading p,
+.heading p{
+    font-size:15px;
+}
+
+/*==============================
+        PROJECTS
+==============================*/
+
+.project-item,
+.project-item.reverse{
+    display:flex;
+    flex-direction:column;
+    gap:35px;
+    text-align:center;
+}
+
+.project-image{
+    order:1 !important;
+}
+
+.project-text{
+    order:2 !important;
+    max-width:100%;
+}
+
+
+
+.image-wrapper{
+
+    width:100%;
+    max-width:500px;
+    height:280px;
+    margin:auto;
+
+}
+
+.github-btn{
+
+    margin:auto;
+
+}
+
+/*==============================
+        EXPERTISE
+==============================*/
+
+.expertise-card{
+    padding:25px;
+}
+
+.expertise-card h3{
+    font-size:20px;
+}
+
+.expertise-card p{
+    font-size:15px;
+}
+
+/*==============================
+        EDUCATION
+==============================*/
+
+.education-box{
+    padding-left:25px;
+}
+
+.education-box::before{
+    left:5px;
+}
+
+.edu-dot{
+    left:-34px;
+}
+
+.edu-content{
+    padding:22px;
+}
+
+.edu-content h3{
+    font-size:20px;
+}
+
+.edu-content h4{
+    font-size:17px;
+}
+
+/*==============================
+        PROJECTS
+==============================*/
+
+.project-item{
+    grid-template-columns:1fr;
+    gap:45px;
+    text-align:center;
+}
+
+
+
+.project-text{
+    max-width:100%;
+}
+
+.project-text h3{
+    font-size:32px;
+}
+
+.project-text p{
+    font-size:15px;
+}
+
+.project-image{
+    width:100%;
+}
+
+.image-wrapper{
+    width:100%;
+    max-width:500px;
+    height:280px;
+    margin:auto;
+}
+
+.github-btn{
+    margin:auto;
+}
+
+/*==============================
+        CONTACT
+==============================*/
+
+.contact-wrapper{
+    flex-direction:column;
+    gap:45px;
+}
+
+.contact-info,
+.contact-form{
+    width:100%;
+}
+
+.contact-info{
+    text-align:center;
+}
+
+.info-box{
+    justify-content:center;
+}
+
+.social-icons{
+    justify-content:center;
+}
+
+.send-btn{
+    width:100%;
+}
+
+/*==============================
+        FOOTER
+==============================*/
+
+.footer-logo{
+    font-size:30px;
+}
+
+.footer-social{
+    gap:15px;
+}
+
+.footer-content p{
+    font-size:15px;
+}
+
+}
+
+/*=====================================
+        576px
+=====================================*/
+
+@media (max-width:576px){
+
+.logo{
+    font-size:28px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero h3{
+    font-size:22px;
+}
+
+.hero-text{
+    font-size:15px;
+}
+
+.profile-wrapper{
+    width:260px;
+    height:260px;
+}
+
+.profile-wrapper img{
+    width:244px;
+    height:244px;
+}
+
+.about-title{
+    font-size:34px;
+}
+
+.about-description{
+    font-size:15px;
+}
+
+.about-btns{
+    flex-direction:column;
+}
+
+.resume-btn,
+.contact-btn,
+.github-btn,
+.hire-btn,
+.send-btn{
+    width:100%;
+    justify-content:center;
+    text-align:center;
+}
+
+.image-wrapper{
+    height:220px;
+}
+
+.contact-form{
+    padding:25px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    font-size:15px;
+}
+
+.footer{
+    padding:60px 0 20px;
+}
+
+.footer-social a{
+    width:45px;
+    height:45px;
+}
+
+}
+
+/* CONTACT INFO */
+
+.contact-info{
+
+    text-align:left;
+
+}
+
+.info-box{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:flex-start;
+
+    gap:18px;
+
+    margin-bottom:25px;
+
+}
+
+.info-box i{
+
+    min-width:60px;
+
+    width:60px;
+
+    height:60px;
+
+    font-size:22px;
+
+}
+
+.info-box div{
+
+    flex:1;
+
+}
+
+.info-box h4{
+
+    font-size:24px;
+
+    margin-bottom:4px;
+
+}
+
+.info-box span{
+
+    font-size:16px;
+
+    word-break:break-word;
+
+}
+
+.social-icons{
+
+    justify-content:flex-start;
+
+}
+
+@media (max-width:768px){
+
+    .about-image{
+
+        width:280px;
+        height:280px;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .about-image{
+
+        width:230px;
+        height:230px;
+
+    }
+
+}
+
+/*=====================================
+        MOBILE TEXT ALIGNMENT
+=====================================*/
+
+.about{
+    text-align:left;
+}
+
+.about-title,
+.section-heading,
+.heading{
+    text-align:center;
+}
+
+.about-description,
+.project-text p,
+.contact-info p,
+.edu-content p,
+.expertise-card p{
+    text-align:left;
+}
+
+.about-btns,
+.hero-btns{
+    justify-content:center;
+}
